@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light dark;
+  --fundo: #e4e9e5;
+  --tinta: #1d2330;
+  --salgueiro: #4d6359;
+  --violeta: #4b3f72;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #161a23;
+    --tinta: #dde3df;
+    --salgueiro: #a9bdb2;
+    --violeta: #bcb0e2;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  background: var(--fundo);
+  color: var(--tinta);
+  font: 1.15rem/1.65 Alegreya, Georgia, serif;
+}
+h1, h2, h3 {
+  font-family: "IM Fell English", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.1;
+}
+h1 { margin: 0; font-size: clamp(2.8rem, 13vw, 5.5rem); }
+h2 { margin-top: 4rem; font-size: 1.8rem; }
+h3 { margin: 0; font-size: 2rem; color: var(--violeta); }
+.raizes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.75rem;
+  margin: .75rem 0 2.5rem;
+  font-style: italic;
+  color: var(--salgueiro);
+}
+.raizes b, a { color: var(--violeta); }
+.lema { font-size: 1.4rem; }
+article {
+  margin-bottom: 2.5rem;
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--salgueiro);
+}
+.sub { margin: 0; font-style: italic; color: var(--salgueiro); }
+summary { cursor: pointer; }
+a:focus-visible, summary:focus-visible {
+  outline: 2px solid var(--violeta);
+  outline-offset: 3px;
+}
+footer { margin-top: 4rem; }
